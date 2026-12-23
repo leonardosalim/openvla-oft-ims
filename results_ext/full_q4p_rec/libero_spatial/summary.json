@@ -1,0 +1,95 @@
+{
+  "started": "2026-11-24T04:32:36",
+  "suite": "libero_spatial",
+  "settings": {
+    "out_dir": "/workspace/results_ext/full_q4p_rec",
+    "ckpt": "/checkpoints/oft",
+    "suite": "libero_spatial,libero_object,libero_goal,libero_10",
+    "trials": 50,
+    "seed": 7,
+    "horizon": 8,
+    "recover": "both",
+    "episodes": "",
+    "save_obs_every": 0,
+    "video": "fail",
+    "replay_resets": 1,
+    "env_seed": 0,
+    "quant": "4bit-llm",
+    "keep": 0.25,
+    "keep_wrist": 0.5,
+    "prune_layer": 3,
+    "score": "attn",
+    "query": "action",
+    "keep_pos": 1,
+    "custom_forward": 1,
+    "strip_hooks": 1
+  },
+  "layers": {
+    "linear_4bit": 225,
+    "linear_bf16": 212
+  },
+  "episodes": 500,
+  "successes": 483,
+  "success_rate": 0.966,
+  "episodes_with_recovery": 19,
+  "per_task": {
+    "pick up the black bowl between the plate and the ramekin and place it on the plate": {
+      "episodes": 50,
+      "successes": 49
+    },
+    "pick up the black bowl next to the ramekin and place it on the plate": {
+      "episodes": 50,
+      "successes": 49
+    },
+    "pick up the black bowl from table center and place it on the plate": {
+      "episodes": 50,
+      "successes": 49
+    },
+    "pick up the black bowl on the cookie box and place it on the plate": {
+      "episodes": 50,
+      "successes": 50
+    },
+    "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate": {
+      "episodes": 50,
+      "successes": 42
+    },
+    "pick up the black bowl on the ramekin and place it on the plate": {
+      "episodes": 50,
+      "successes": 48
+    },
+    "pick up the black bowl next to the cookie box and place it on the plate": {
+      "episodes": 50,
+      "successes": 50
+    },
+    "pick up the black bowl on the stove and place it on the plate": {
+      "episodes": 50,
+      "successes": 47
+    },
+    "pick up the black bowl next to the plate and place it on the plate": {
+      "episodes": 50,
+      "successes": 49
+    },
+    "pick up the black bowl on the wooden cabinet and place it on the plate": {
+      "episodes": 50,
+      "successes": 50
+    }
+  },
+  "vram": {
+    "after_model_load_gib": 5.603,
+    "peak_torch_allocated_gib": 5.885,
+    "peak_torch_reserved_gib": 6.02,
+    "peak_nvidia_smi_gib": 22.881
+  },
+  "time": {
+    "model_load_s": 8.5,
+    "wall_clock_this_process_s": 4932.0,
+    "episode_time_sum_s": 4871.7
+  },
+  "policy_speed": {
+    "calls": 6803,
+    "latency_mean_ms": 261.74,
+    "latency_p50_ms_this_process": 232.24,
+    "latency_p95_ms_this_process": 398.48,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronised. Only valid as a speed measurement when nothing else was using the GPU."
+  }
+}

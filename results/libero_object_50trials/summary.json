@@ -1,0 +1,97 @@
+{
+  "started": "2026-10-03T17:50:16",
+  "args": [
+    "--pretrained_checkpoint",
+    "/checkpoints/oft",
+    "--task_suite_name",
+    "libero_object",
+    "--num_trials_per_task",
+    "50",
+    "--center_crop",
+    "True",
+    "--seed",
+    "7"
+  ],
+  "success_rate": 0.974,
+  "episodes": 500,
+  "successes": 487,
+  "per_task": {
+    "pick up the alphabet soup and place it in the basket": {
+      "episodes": 50,
+      "successes": 45,
+      "success_rate": 0.9
+    },
+    "pick up the cream cheese and place it in the basket": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "pick up the salad dressing and place it in the basket": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "pick up the bbq sauce and place it in the basket": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "pick up the ketchup and place it in the basket": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "pick up the tomato sauce and place it in the basket": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "pick up the butter and place it in the basket": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "pick up the milk and place it in the basket": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "pick up the chocolate pudding and place it in the basket": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "pick up the orange juice and place it in the basket": {
+      "episodes": 50,
+      "successes": 47,
+      "success_rate": 0.94
+    }
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "driver": "595.91.07",
+    "gpu_memory_total": "24576 MiB",
+    "torch": "2.2.0+cu121",
+    "cuda": "12.1"
+  },
+  "vram": {
+    "peak_torch_allocated_gib": 14.972,
+    "peak_torch_reserved_gib": 15.148,
+    "peak_nvidia_smi_gib": 16.638,
+    "after_model_load_gib": 14.403
+  },
+  "time": {
+    "wall_clock_total_s": 4689.3,
+    "model_load_s": 171.59,
+    "eval_s": 4517.7
+  },
+  "policy_speed": {
+    "calls": 8842,
+    "actions_per_call": 8,
+    "latency_mean_ms": 203.31,
+    "latency_p50_ms": 201.88,
+    "latency_p95_ms": 221.37,
+    "throughput_actions_per_s": 39.35,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronized, first call excluded as warm-up"
+  }
+}

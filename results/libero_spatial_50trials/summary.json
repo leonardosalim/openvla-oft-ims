@@ -1,0 +1,97 @@
+{
+  "started": "2026-10-03T22:23:51",
+  "args": [
+    "--pretrained_checkpoint",
+    "/checkpoints/oft",
+    "--task_suite_name",
+    "libero_spatial",
+    "--num_trials_per_task",
+    "50",
+    "--center_crop",
+    "True",
+    "--seed",
+    "7"
+  ],
+  "success_rate": 0.978,
+  "episodes": 500,
+  "successes": 489,
+  "per_task": {
+    "pick up the black bowl between the plate and the ramekin and place it on the plate": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl next to the ramekin and place it on the plate": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "pick up the black bowl from table center and place it on the plate": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl on the cookie box and place it on the plate": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate": {
+      "episodes": 50,
+      "successes": 48,
+      "success_rate": 0.96
+    },
+    "pick up the black bowl on the ramekin and place it on the plate": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "pick up the black bowl next to the cookie box and place it on the plate": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl on the stove and place it on the plate": {
+      "episodes": 50,
+      "successes": 45,
+      "success_rate": 0.9
+    },
+    "pick up the black bowl next to the plate and place it on the plate": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl on the wooden cabinet and place it on the plate": {
+      "episodes": 50,
+      "successes": 48,
+      "success_rate": 0.96
+    }
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "driver": "595.91.07",
+    "gpu_memory_total": "24576 MiB",
+    "torch": "2.2.0+cu121",
+    "cuda": "12.1"
+  },
+  "vram": {
+    "peak_torch_allocated_gib": 14.977,
+    "peak_torch_reserved_gib": 15.178,
+    "peak_nvidia_smi_gib": 16.789,
+    "after_model_load_gib": 14.403
+  },
+  "time": {
+    "wall_clock_total_s": 4249.6,
+    "model_load_s": 5.64,
+    "eval_s": 4244.0
+  },
+  "policy_speed": {
+    "calls": 6707,
+    "actions_per_call": 8,
+    "latency_mean_ms": 203.32,
+    "latency_p50_ms": 201.4,
+    "latency_p95_ms": 221.99,
+    "throughput_actions_per_s": 39.35,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronized, first call excluded as warm-up"
+  }
+}

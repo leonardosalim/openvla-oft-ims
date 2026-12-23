@@ -1,0 +1,82 @@
+{
+  "started": "2026-11-24T03:18:12",
+  "suite": "libero_object",
+  "settings": {
+    "out_dir": "/workspace/results_ext/rec_both",
+    "ckpt": "/checkpoints/oft",
+    "suite": "libero_spatial,libero_object,libero_goal,libero_10",
+    "trials": 50,
+    "seed": 7,
+    "horizon": 8,
+    "recover": "both",
+    "episodes": "/workspace/results_ext/lists/fail_{suite}.json",
+    "save_obs_every": 0,
+    "video": "all",
+    "replay_resets": 1,
+    "quant": "none",
+    "keep": 1.0,
+    "keep_wrist": -1.0,
+    "prune_layer": 2,
+    "score": "attn",
+    "query": "action",
+    "keep_pos": 1,
+    "custom_forward": 1,
+    "strip_hooks": 0
+  },
+  "layers": {
+    "linear_4bit": 0,
+    "linear_bf16": 437
+  },
+  "episodes": 13,
+  "successes": 1,
+  "success_rate": 0.07692307692307693,
+  "episodes_with_recovery": 13,
+  "per_task": {
+    "pick up the alphabet soup and place it in the basket": {
+      "episodes": 5,
+      "successes": 0
+    },
+    "pick up the cream cheese and place it in the basket": {
+      "episodes": 1,
+      "successes": 1
+    },
+    "pick up the salad dressing and place it in the basket": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "pick up the bbq sauce and place it in the basket": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "pick up the tomato sauce and place it in the basket": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "pick up the butter and place it in the basket": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "pick up the orange juice and place it in the basket": {
+      "episodes": 3,
+      "successes": 0
+    }
+  },
+  "vram": {
+    "after_model_load_gib": 14.411,
+    "peak_torch_allocated_gib": 14.471,
+    "peak_torch_reserved_gib": 14.732,
+    "peak_nvidia_smi_gib": 22.823
+  },
+  "time": {
+    "model_load_s": 0.0,
+    "wall_clock_this_process_s": 538.9,
+    "episode_time_sum_s": 237.3
+  },
+  "policy_speed": {
+    "calls": 443,
+    "latency_mean_ms": 259.5,
+    "latency_p50_ms_this_process": 233.39,
+    "latency_p95_ms_this_process": 390.32,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronised. Only valid as a speed measurement when nothing else was using the GPU."
+  }
+}

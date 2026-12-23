@@ -1,0 +1,10 @@
+{"task": "pick up the black bowl between the plate and the ramekin and place it on the plate", "success": true, "policy_steps": 77, "policy_calls": 10, "duration_s": 13.6}
+{"task": "pick up the black bowl next to the ramekin and place it on the plate", "success": true, "policy_steps": 101, "policy_calls": 13, "duration_s": 7.704}
+{"task": "pick up the black bowl from table center and place it on the plate", "success": true, "policy_steps": 93, "policy_calls": 12, "duration_s": 7.167}
+{"task": "pick up the black bowl on the cookie box and place it on the plate", "success": true, "policy_steps": 80, "policy_calls": 10, "duration_s": 6.41}
+{"task": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 8.925}
+{"task": "pick up the black bowl on the ramekin and place it on the plate", "success": true, "policy_steps": 92, "policy_calls": 12, "duration_s": 7.318}
+{"task": "pick up the black bowl next to the cookie box and place it on the plate", "success": true, "policy_steps": 109, "policy_calls": 14, "duration_s": 8.069}
+{"task": "pick up the black bowl on the stove and place it on the plate", "success": true, "policy_steps": 110, "policy_calls": 14, "duration_s": 8.257}
+{"task": "pick up the black bowl next to the plate and place it on the plate", "success": true, "policy_steps": 97, "policy_calls": 13, "duration_s": 7.404}
+{"task": "pick up the black bowl on the wooden cabinet and place it on the plate", "success": true, "policy_steps": 113, "policy_calls": 15, "duration_s": 8.276}

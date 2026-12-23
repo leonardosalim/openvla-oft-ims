@@ -1,0 +1,97 @@
+{
+  "started": "2026-10-03T19:08:45",
+  "args": [
+    "--pretrained_checkpoint",
+    "/checkpoints/oft",
+    "--task_suite_name",
+    "libero_goal",
+    "--num_trials_per_task",
+    "50",
+    "--center_crop",
+    "True",
+    "--seed",
+    "7"
+  ],
+  "success_rate": 0.96,
+  "episodes": 500,
+  "successes": 480,
+  "per_task": {
+    "open the middle drawer of the cabinet": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "put the bowl on the stove": {
+      "episodes": 50,
+      "successes": 48,
+      "success_rate": 0.96
+    },
+    "put the wine bottle on top of the cabinet": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "open the top drawer and put the bowl inside": {
+      "episodes": 50,
+      "successes": 45,
+      "success_rate": 0.9
+    },
+    "put the bowl on top of the cabinet": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "push the plate to the front of the stove": {
+      "episodes": 50,
+      "successes": 48,
+      "success_rate": 0.96
+    },
+    "put the cream cheese in the bowl": {
+      "episodes": 50,
+      "successes": 46,
+      "success_rate": 0.92
+    },
+    "turn on the stove": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "put the bowl on the plate": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "put the wine bottle on the rack": {
+      "episodes": 50,
+      "successes": 45,
+      "success_rate": 0.9
+    }
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "driver": "595.91.07",
+    "gpu_memory_total": "24576 MiB",
+    "torch": "2.2.0+cu121",
+    "cuda": "12.1"
+  },
+  "vram": {
+    "peak_torch_allocated_gib": 14.969,
+    "peak_torch_reserved_gib": 15.076,
+    "peak_nvidia_smi_gib": 16.543,
+    "after_model_load_gib": 14.403
+  },
+  "time": {
+    "wall_clock_total_s": 3989.8,
+    "model_load_s": 4.18,
+    "eval_s": 3985.6
+  },
+  "policy_speed": {
+    "calls": 7333,
+    "actions_per_call": 8,
+    "latency_mean_ms": 203.28,
+    "latency_p50_ms": 201.53,
+    "latency_p95_ms": 220.07,
+    "throughput_actions_per_s": 39.35,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronized, first call excluded as warm-up"
+  }
+}

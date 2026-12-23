@@ -1,0 +1,95 @@
+{
+  "started": "2026-11-24T17:41:51",
+  "suite": "libero_10",
+  "settings": {
+    "out_dir": "/workspace/results_ext/clean_q4p",
+    "ckpt": "/checkpoints/oft",
+    "suite": "libero_spatial,libero_object,libero_goal,libero_10",
+    "trials": 2,
+    "seed": 7,
+    "horizon": 8,
+    "recover": "none",
+    "episodes": "",
+    "save_obs_every": 0,
+    "video": "none",
+    "replay_resets": 1,
+    "env_seed": 0,
+    "quant": "4bit-llm",
+    "keep": 0.25,
+    "keep_wrist": 0.5,
+    "prune_layer": 3,
+    "score": "attn",
+    "query": "action",
+    "keep_pos": 1,
+    "custom_forward": 1,
+    "strip_hooks": 1
+  },
+  "layers": {
+    "linear_4bit": 225,
+    "linear_bf16": 212
+  },
+  "episodes": 20,
+  "successes": 19,
+  "success_rate": 0.95,
+  "episodes_with_recovery": 0,
+  "per_task": {
+    "put both the alphabet soup and the tomato sauce in the basket": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "put both the cream cheese box and the butter in the basket": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "turn on the stove and put the moka pot on it": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "put the black bowl in the bottom drawer of the cabinet and close it": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "put the white mug on the left plate and put the yellow and white mug on the right plate": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "pick up the book and place it in the back compartment of the caddy": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "put the white mug on the plate and put the chocolate pudding to the right of the plate": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "put both the alphabet soup and the cream cheese box in the basket": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "put both moka pots on the stove": {
+      "episodes": 2,
+      "successes": 1
+    },
+    "put the yellow and white mug in the microwave and close it": {
+      "episodes": 2,
+      "successes": 2
+    }
+  },
+  "vram": {
+    "after_model_load_gib": 5.611,
+    "peak_torch_allocated_gib": 5.742,
+    "peak_torch_reserved_gib": 6.02,
+    "peak_nvidia_smi_gib": 7.489
+  },
+  "time": {
+    "model_load_s": 0.0,
+    "wall_clock_this_process_s": 312.8,
+    "episode_time_sum_s": 295.0
+  },
+  "policy_speed": {
+    "calls": 636,
+    "latency_mean_ms": 234.72,
+    "latency_p50_ms_this_process": 234.64,
+    "latency_p95_ms_this_process": 238.89,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronised. Only valid as a speed measurement when nothing else was using the GPU."
+  }
+}

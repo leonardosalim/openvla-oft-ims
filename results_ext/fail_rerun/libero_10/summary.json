@@ -1,0 +1,84 @@
+{
+  "started": "2026-11-23T06:28:10",
+  "settings": {
+    "out_dir": "/workspace/results_ext/fail_rerun/libero_10",
+    "ckpt": "/checkpoints/oft",
+    "suite": "libero_10",
+    "trials": 50,
+    "seed": 7,
+    "horizon": 8,
+    "recover": "none",
+    "episodes": "/workspace/results_ext/lists/fail_libero_10.json",
+    "save_obs_every": 0,
+    "video": "all",
+    "replay_resets": 1,
+    "quant": "none",
+    "keep": 1.0,
+    "keep_wrist": -1.0,
+    "prune_layer": 2,
+    "score": "attn",
+    "query": "action",
+    "keep_pos": 1,
+    "custom_forward": 1
+  },
+  "layers": {
+    "linear_4bit": 0,
+    "linear_bf16": 437
+  },
+  "episodes": 27,
+  "successes": 0,
+  "success_rate": 0.0,
+  "episodes_with_recovery": 0,
+  "per_task": {
+    "put both the alphabet soup and the tomato sauce in the basket": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "put the black bowl in the bottom drawer of the cabinet and close it": {
+      "episodes": 5,
+      "successes": 0
+    },
+    "put the white mug on the left plate and put the yellow and white mug on the right plate": {
+      "episodes": 5,
+      "successes": 0
+    },
+    "pick up the book and place it in the back compartment of the caddy": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "put the white mug on the plate and put the chocolate pudding to the right of the plate": {
+      "episodes": 3,
+      "successes": 0
+    },
+    "put both the alphabet soup and the cream cheese box in the basket": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "put both moka pots on the stove": {
+      "episodes": 5,
+      "successes": 0
+    },
+    "put the yellow and white mug in the microwave and close it": {
+      "episodes": 6,
+      "successes": 0
+    }
+  },
+  "vram": {
+    "after_model_load_gib": 14.403,
+    "peak_torch_allocated_gib": 14.685,
+    "peak_torch_reserved_gib": 14.734,
+    "peak_nvidia_smi_gib": 16.202
+  },
+  "time": {
+    "model_load_s": 10.1,
+    "wall_clock_this_process_s": 1129.9,
+    "episode_time_sum_s": 730.9
+  },
+  "policy_speed": {
+    "calls": 1755,
+    "latency_mean_ms": 207.09,
+    "latency_p50_ms_this_process": 206.43,
+    "latency_p95_ms_this_process": 211.92,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronised. Only valid as a speed measurement when nothing else was using the GPU."
+  }
+}

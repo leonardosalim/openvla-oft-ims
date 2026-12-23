@@ -1,0 +1,79 @@
+{
+  "started": "2026-11-23T06:10:23",
+  "settings": {
+    "out_dir": "/workspace/results_ext/fail_rerun/libero_object",
+    "ckpt": "/checkpoints/oft",
+    "suite": "libero_object",
+    "trials": 50,
+    "seed": 7,
+    "horizon": 8,
+    "recover": "none",
+    "episodes": "/workspace/results_ext/lists/fail_libero_object.json",
+    "save_obs_every": 0,
+    "video": "all",
+    "quant": "none",
+    "keep": 1.0,
+    "keep_wrist": -1.0,
+    "prune_layer": 2,
+    "score": "attn",
+    "query": "action",
+    "keep_pos": 1,
+    "custom_forward": 1
+  },
+  "layers": {
+    "linear_4bit": 0,
+    "linear_bf16": 437
+  },
+  "episodes": 13,
+  "successes": 0,
+  "success_rate": 0.0,
+  "episodes_with_recovery": 0,
+  "per_task": {
+    "pick up the alphabet soup and place it in the basket": {
+      "episodes": 5,
+      "successes": 0
+    },
+    "pick up the cream cheese and place it in the basket": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "pick up the salad dressing and place it in the basket": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "pick up the bbq sauce and place it in the basket": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "pick up the tomato sauce and place it in the basket": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "pick up the butter and place it in the basket": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "pick up the orange juice and place it in the basket": {
+      "episodes": 3,
+      "successes": 0
+    }
+  },
+  "vram": {
+    "after_model_load_gib": 14.403,
+    "peak_torch_allocated_gib": 14.685,
+    "peak_torch_reserved_gib": 14.732,
+    "peak_nvidia_smi_gib": 15.769
+  },
+  "time": {
+    "model_load_s": 11.5,
+    "wall_clock_this_process_s": 234.3,
+    "episode_time_sum_s": 203.7
+  },
+  "policy_speed": {
+    "calls": 455,
+    "latency_mean_ms": 204.13,
+    "latency_p50_ms_this_process": 203.58,
+    "latency_p95_ms_this_process": 206.27,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronised. Only valid as a speed measurement when nothing else was using the GPU."
+  }
+}

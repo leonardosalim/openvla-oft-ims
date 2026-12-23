@@ -1,0 +1,500 @@
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 24.102}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 169, "policy_calls": 22, "duration_s": 10.224}
+{"task": "pick up the alphabet soup and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 14.939}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.364}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 142, "policy_calls": 18, "duration_s": 8.666}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 135, "policy_calls": 17, "duration_s": 8.177}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.208}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 144, "policy_calls": 18, "duration_s": 8.847}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 265, "policy_calls": 34, "duration_s": 14.528}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 8.722}
+{"task": "pick up the alphabet soup and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 14.353}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 138, "policy_calls": 18, "duration_s": 8.702}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 141, "policy_calls": 18, "duration_s": 8.402}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 8.376}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 132, "policy_calls": 17, "duration_s": 8.456}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.108}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 147, "policy_calls": 19, "duration_s": 8.987}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 138, "policy_calls": 18, "duration_s": 8.571}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 161, "policy_calls": 21, "duration_s": 9.365}
+{"task": "pick up the alphabet soup and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 14.753}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 134, "policy_calls": 17, "duration_s": 8.218}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 141, "policy_calls": 18, "duration_s": 8.859}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 145, "policy_calls": 19, "duration_s": 9.007}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.334}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 151, "policy_calls": 19, "duration_s": 9.383}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 8.776}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 133, "policy_calls": 17, "duration_s": 8.673}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 8.943}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.295}
+{"task": "pick up the alphabet soup and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 15.966}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 138, "policy_calls": 18, "duration_s": 8.47}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 142, "policy_calls": 18, "duration_s": 8.659}
+{"task": "pick up the alphabet soup and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 14.728}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 135, "policy_calls": 17, "duration_s": 8.596}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 7.693}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 8.406}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 8.723}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 9.132}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 139, "policy_calls": 18, "duration_s": 9.268}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 132, "policy_calls": 17, "duration_s": 8.322}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 134, "policy_calls": 17, "duration_s": 8.589}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 8.875}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 134, "policy_calls": 17, "duration_s": 8.459}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 241, "policy_calls": 31, "duration_s": 13.8}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 148, "policy_calls": 19, "duration_s": 9.464}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 8.668}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 165, "policy_calls": 21, "duration_s": 10.294}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 9.332}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.467}
+{"task": "pick up the alphabet soup and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 7.988}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 122, "policy_calls": 16, "duration_s": 7.589}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 8.109}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.376}
+{"task": "pick up the cream cheese and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 15.988}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 117, "policy_calls": 15, "duration_s": 7.904}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 8.293}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.658}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.297}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 154, "policy_calls": 20, "duration_s": 9.818}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 8.224}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 8.127}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.743}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 132, "policy_calls": 17, "duration_s": 8.645}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 131, "policy_calls": 17, "duration_s": 8.533}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.943}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 122, "policy_calls": 16, "duration_s": 8.347}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 131, "policy_calls": 17, "duration_s": 8.652}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 8.207}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 193, "policy_calls": 25, "duration_s": 11.758}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 120, "policy_calls": 15, "duration_s": 7.928}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 7.862}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.431}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.966}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 8.233}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 8.253}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 8.237}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.679}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.301}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 8.473}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 131, "policy_calls": 17, "duration_s": 8.578}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 135, "policy_calls": 17, "duration_s": 8.506}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 122, "policy_calls": 16, "duration_s": 8.173}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 9.186}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 8.085}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.328}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.117}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 8.226}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 8.315}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.544}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.14}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.207}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 120, "policy_calls": 15, "duration_s": 7.985}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.19}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 9.077}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.301}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 120, "policy_calls": 15, "duration_s": 7.924}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 130, "policy_calls": 17, "duration_s": 8.698}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 8.286}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.231}
+{"task": "pick up the cream cheese and place it in the basket", "success": true, "policy_steps": 134, "policy_calls": 17, "duration_s": 8.739}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 116, "policy_calls": 15, "duration_s": 7.649}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 116, "policy_calls": 15, "duration_s": 8.123}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 112, "policy_calls": 14, "duration_s": 7.667}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 116, "policy_calls": 15, "duration_s": 8.131}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 110, "policy_calls": 14, "duration_s": 7.762}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 122, "policy_calls": 16, "duration_s": 8.362}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 7.749}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 110, "policy_calls": 14, "duration_s": 7.659}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.828}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 117, "policy_calls": 15, "duration_s": 8.214}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 111, "policy_calls": 14, "duration_s": 7.655}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 8.006}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 8.069}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.644}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.714}
+{"task": "pick up the salad dressing and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 15.604}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 112, "policy_calls": 14, "duration_s": 7.242}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 116, "policy_calls": 15, "duration_s": 7.666}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 120, "policy_calls": 15, "duration_s": 7.55}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 116, "policy_calls": 15, "duration_s": 7.675}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 7.758}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 7.917}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 116, "policy_calls": 15, "duration_s": 7.493}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 113, "policy_calls": 15, "duration_s": 7.393}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 122, "policy_calls": 16, "duration_s": 7.916}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 7.957}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.491}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 117, "policy_calls": 15, "duration_s": 7.543}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 7.893}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.723}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 112, "policy_calls": 14, "duration_s": 7.302}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 110, "policy_calls": 14, "duration_s": 7.278}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.642}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 8.044}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.446}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.723}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.82}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.885}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 117, "policy_calls": 15, "duration_s": 7.593}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.721}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 7.499}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 7.722}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.7}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 113, "policy_calls": 15, "duration_s": 7.412}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 7.49}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.748}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.452}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 110, "policy_calls": 14, "duration_s": 7.237}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 161, "policy_calls": 21, "duration_s": 10.263}
+{"task": "pick up the salad dressing and place it in the basket", "success": true, "policy_steps": 120, "policy_calls": 15, "duration_s": 7.756}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 7.281}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 7.882}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 160, "policy_calls": 20, "duration_s": 9.621}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 132, "policy_calls": 17, "duration_s": 8.329}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 164, "policy_calls": 21, "duration_s": 9.436}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 8.056}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.028}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 110, "policy_calls": 14, "duration_s": 7.212}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 7.98}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.409}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.675}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 130, "policy_calls": 17, "duration_s": 8.209}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.395}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 155, "policy_calls": 20, "duration_s": 9.808}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 8.893}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 8.128}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 9.78}
+{"task": "pick up the bbq sauce and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 15.89}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.161}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 162, "policy_calls": 21, "duration_s": 9.845}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.031}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.882}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 8.392}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.325}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 173, "policy_calls": 22, "duration_s": 10.433}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.682}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 117, "policy_calls": 15, "duration_s": 7.627}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.271}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.106}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 131, "policy_calls": 17, "duration_s": 8.35}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 7.99}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 116, "policy_calls": 15, "duration_s": 7.509}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 8.002}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 7.987}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 182, "policy_calls": 23, "duration_s": 10.64}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 7.892}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 160, "policy_calls": 20, "duration_s": 9.457}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.468}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 8.215}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.625}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 8.005}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 7.758}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 7.862}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.69}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 7.718}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 130, "policy_calls": 17, "duration_s": 8.29}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 8.089}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.337}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 122, "policy_calls": 16, "duration_s": 8.315}
+{"task": "pick up the bbq sauce and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 8.551}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.543}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 148, "policy_calls": 19, "duration_s": 9.426}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 138, "policy_calls": 18, "duration_s": 8.982}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 141, "policy_calls": 18, "duration_s": 9.053}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.638}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 130, "policy_calls": 17, "duration_s": 8.673}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 131, "policy_calls": 17, "duration_s": 8.769}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 148, "policy_calls": 19, "duration_s": 9.702}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 139, "policy_calls": 18, "duration_s": 8.852}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 140, "policy_calls": 18, "duration_s": 9.006}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 139, "policy_calls": 18, "duration_s": 8.797}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 8.279}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 133, "policy_calls": 17, "duration_s": 8.862}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 9.117}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 147, "policy_calls": 19, "duration_s": 9.218}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 145, "policy_calls": 19, "duration_s": 9.243}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 141, "policy_calls": 18, "duration_s": 8.868}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 140, "policy_calls": 18, "duration_s": 8.743}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 8.722}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 8.778}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 132, "policy_calls": 17, "duration_s": 8.152}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 8.654}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 8.709}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 138, "policy_calls": 18, "duration_s": 8.67}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 142, "policy_calls": 18, "duration_s": 8.489}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.626}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.27}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 131, "policy_calls": 17, "duration_s": 8.549}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 133, "policy_calls": 17, "duration_s": 8.398}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.332}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.206}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 142, "policy_calls": 18, "duration_s": 8.668}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 130, "policy_calls": 17, "duration_s": 8.186}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 139, "policy_calls": 18, "duration_s": 8.509}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 8.819}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 8.772}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 134, "policy_calls": 17, "duration_s": 8.174}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 141, "policy_calls": 18, "duration_s": 8.756}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.54}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 135, "policy_calls": 17, "duration_s": 8.569}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.008}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 133, "policy_calls": 17, "duration_s": 8.267}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 138, "policy_calls": 18, "duration_s": 8.685}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 138, "policy_calls": 18, "duration_s": 8.837}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 145, "policy_calls": 19, "duration_s": 9.07}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.34}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 139, "policy_calls": 18, "duration_s": 8.681}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 142, "policy_calls": 18, "duration_s": 8.925}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 133, "policy_calls": 17, "duration_s": 8.338}
+{"task": "pick up the ketchup and place it in the basket", "success": true, "policy_steps": 144, "policy_calls": 18, "duration_s": 8.692}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 111, "policy_calls": 14, "duration_s": 7.277}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 112, "policy_calls": 14, "duration_s": 7.294}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 7.98}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 8.086}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 152, "policy_calls": 19, "duration_s": 9.304}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 7.897}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 117, "policy_calls": 15, "duration_s": 7.734}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.224}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 8.181}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 7.885}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.327}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 8.137}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 7.916}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.559}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 176, "policy_calls": 22, "duration_s": 10.625}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 8.19}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 131, "policy_calls": 17, "duration_s": 8.427}
+{"task": "pick up the tomato sauce and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 16.48}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 122, "policy_calls": 16, "duration_s": 7.939}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.918}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 133, "policy_calls": 17, "duration_s": 8.707}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.738}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 7.59}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.168}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.03}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 217, "policy_calls": 28, "duration_s": 12.887}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.61}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 7.864}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 8.413}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 122, "policy_calls": 16, "duration_s": 8.06}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 8.039}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.502}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 179, "policy_calls": 23, "duration_s": 10.984}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 8.084}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 116, "policy_calls": 15, "duration_s": 7.689}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.985}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 8.168}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.29}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 8.112}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 120, "policy_calls": 15, "duration_s": 7.666}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 8.183}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.434}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.85}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 7.948}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 122, "policy_calls": 16, "duration_s": 7.98}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 120, "policy_calls": 15, "duration_s": 7.905}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.712}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.425}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 131, "policy_calls": 17, "duration_s": 8.715}
+{"task": "pick up the tomato sauce and place it in the basket", "success": true, "policy_steps": 116, "policy_calls": 15, "duration_s": 7.562}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 139, "policy_calls": 18, "duration_s": 8.651}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 145, "policy_calls": 19, "duration_s": 9.018}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 8.915}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 152, "policy_calls": 19, "duration_s": 9.248}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 243, "policy_calls": 31, "duration_s": 14.02}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 148, "policy_calls": 19, "duration_s": 9.136}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.18}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 140, "policy_calls": 18, "duration_s": 9.085}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 8.894}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 211, "policy_calls": 27, "duration_s": 12.401}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.133}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 144, "policy_calls": 18, "duration_s": 9.048}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 154, "policy_calls": 20, "duration_s": 9.363}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 8.76}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 147, "policy_calls": 19, "duration_s": 9.147}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 154, "policy_calls": 20, "duration_s": 9.656}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 145, "policy_calls": 19, "duration_s": 9.136}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.206}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 9.036}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 159, "policy_calls": 20, "duration_s": 9.812}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.154}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 143, "policy_calls": 18, "duration_s": 8.88}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 153, "policy_calls": 20, "duration_s": 9.427}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 147, "policy_calls": 19, "duration_s": 9.136}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 140, "policy_calls": 18, "duration_s": 8.74}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 226, "policy_calls": 29, "duration_s": 13.019}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.287}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 139, "policy_calls": 18, "duration_s": 8.614}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 154, "policy_calls": 20, "duration_s": 9.376}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 159, "policy_calls": 20, "duration_s": 9.847}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.419}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 145, "policy_calls": 19, "duration_s": 9.139}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 153, "policy_calls": 20, "duration_s": 9.401}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 141, "policy_calls": 18, "duration_s": 8.85}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 150, "policy_calls": 19, "duration_s": 8.999}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 145, "policy_calls": 19, "duration_s": 9.208}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 153, "policy_calls": 20, "duration_s": 9.562}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 159, "policy_calls": 20, "duration_s": 9.816}
+{"task": "pick up the butter and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 15.792}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.153}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 147, "policy_calls": 19, "duration_s": 8.856}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 145, "policy_calls": 19, "duration_s": 9.269}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 138, "policy_calls": 18, "duration_s": 8.865}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 140, "policy_calls": 18, "duration_s": 8.663}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 177, "policy_calls": 23, "duration_s": 10.822}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.067}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 149, "policy_calls": 19, "duration_s": 9.274}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.155}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 144, "policy_calls": 18, "duration_s": 8.688}
+{"task": "pick up the butter and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 8.741}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 120, "policy_calls": 15, "duration_s": 7.735}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.052}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 140, "policy_calls": 18, "duration_s": 8.875}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 8.089}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 7.892}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 8.253}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 8.051}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.463}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.084}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 163, "policy_calls": 21, "duration_s": 9.901}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 132, "policy_calls": 17, "duration_s": 8.255}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 7.967}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 131, "policy_calls": 17, "duration_s": 8.455}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 135, "policy_calls": 17, "duration_s": 8.488}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 130, "policy_calls": 17, "duration_s": 8.56}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 122, "policy_calls": 16, "duration_s": 7.933}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 134, "policy_calls": 17, "duration_s": 8.474}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 134, "policy_calls": 17, "duration_s": 8.579}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.063}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 7.955}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.449}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 180, "policy_calls": 23, "duration_s": 10.657}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 8.027}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 8.107}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.231}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 7.987}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.352}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 7.958}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 193, "policy_calls": 25, "duration_s": 11.617}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.122}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 122, "policy_calls": 16, "duration_s": 7.9}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 7.954}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.324}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 131, "policy_calls": 17, "duration_s": 8.642}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 192, "policy_calls": 24, "duration_s": 11.141}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 7.805}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 8.395}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.407}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 132, "policy_calls": 17, "duration_s": 8.45}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 130, "policy_calls": 17, "duration_s": 8.418}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 138, "policy_calls": 18, "duration_s": 8.854}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.498}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 8.017}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 131, "policy_calls": 17, "duration_s": 8.548}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 132, "policy_calls": 17, "duration_s": 8.279}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 171, "policy_calls": 22, "duration_s": 10.25}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 135, "policy_calls": 17, "duration_s": 8.249}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 126, "policy_calls": 16, "duration_s": 8.389}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.509}
+{"task": "pick up the milk and place it in the basket", "success": true, "policy_steps": 222, "policy_calls": 28, "duration_s": 13.266}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.534}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 153, "policy_calls": 20, "duration_s": 9.63}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 154, "policy_calls": 20, "duration_s": 9.552}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.14}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 144, "policy_calls": 18, "duration_s": 9.022}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 148, "policy_calls": 19, "duration_s": 9.092}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.514}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 142, "policy_calls": 18, "duration_s": 8.754}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 154, "policy_calls": 20, "duration_s": 9.378}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 145, "policy_calls": 19, "duration_s": 9.251}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 138, "policy_calls": 18, "duration_s": 8.784}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.5}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 150, "policy_calls": 19, "duration_s": 9.302}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 153, "policy_calls": 20, "duration_s": 9.723}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 144, "policy_calls": 18, "duration_s": 8.941}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 144, "policy_calls": 18, "duration_s": 9.174}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 150, "policy_calls": 19, "duration_s": 9.177}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 152, "policy_calls": 19, "duration_s": 9.385}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 140, "policy_calls": 18, "duration_s": 8.515}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 148, "policy_calls": 19, "duration_s": 9.086}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 8.789}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 140, "policy_calls": 18, "duration_s": 8.981}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 155, "policy_calls": 20, "duration_s": 9.547}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.097}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 147, "policy_calls": 19, "duration_s": 9.216}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 152, "policy_calls": 19, "duration_s": 9.022}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.152}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 142, "policy_calls": 18, "duration_s": 9.01}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 154, "policy_calls": 20, "duration_s": 9.772}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 141, "policy_calls": 18, "duration_s": 8.862}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 178, "policy_calls": 23, "duration_s": 10.4}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 151, "policy_calls": 19, "duration_s": 9.39}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 147, "policy_calls": 19, "duration_s": 9.224}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 152, "policy_calls": 19, "duration_s": 9.417}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.263}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 146, "policy_calls": 19, "duration_s": 9.205}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 145, "policy_calls": 19, "duration_s": 9.32}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 150, "policy_calls": 19, "duration_s": 9.346}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 147, "policy_calls": 19, "duration_s": 9.222}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 144, "policy_calls": 18, "duration_s": 8.644}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.507}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 139, "policy_calls": 18, "duration_s": 9.077}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 147, "policy_calls": 19, "duration_s": 9.413}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 153, "policy_calls": 20, "duration_s": 9.65}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 144, "policy_calls": 18, "duration_s": 8.951}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 141, "policy_calls": 18, "duration_s": 8.817}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 138, "policy_calls": 18, "duration_s": 8.762}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 169, "policy_calls": 22, "duration_s": 10.701}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 140, "policy_calls": 18, "duration_s": 8.819}
+{"task": "pick up the chocolate pudding and place it in the basket", "success": true, "policy_steps": 144, "policy_calls": 18, "duration_s": 9.041}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 8.022}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 120, "policy_calls": 15, "duration_s": 7.744}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 113, "policy_calls": 15, "duration_s": 7.687}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 111, "policy_calls": 14, "duration_s": 7.542}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.841}
+{"task": "pick up the orange juice and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 15.203}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 147, "policy_calls": 19, "duration_s": 9.362}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 157, "policy_calls": 20, "duration_s": 9.799}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 111, "policy_calls": 14, "duration_s": 7.539}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.714}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.207}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 8.262}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 125, "policy_calls": 16, "duration_s": 7.988}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 130, "policy_calls": 17, "duration_s": 8.562}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.117}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 117, "policy_calls": 15, "duration_s": 8.002}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 120, "policy_calls": 15, "duration_s": 7.621}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.703}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.61}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 7.959}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.845}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 109, "policy_calls": 14, "duration_s": 7.301}
+{"task": "pick up the orange juice and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 16.14}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.757}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 117, "policy_calls": 15, "duration_s": 7.652}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 7.967}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 7.449}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 137, "policy_calls": 18, "duration_s": 8.744}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 8.01}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.701}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 128, "policy_calls": 16, "duration_s": 8.166}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.904}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.769}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 115, "policy_calls": 15, "duration_s": 7.72}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 124, "policy_calls": 16, "duration_s": 8.153}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 123, "policy_calls": 16, "duration_s": 7.752}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 119, "policy_calls": 15, "duration_s": 7.718}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 116, "policy_calls": 15, "duration_s": 7.778}
+{"task": "pick up the orange juice and place it in the basket", "success": false, "policy_steps": 280, "policy_calls": 35, "duration_s": 15.546}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.446}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.244}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 132, "policy_calls": 17, "duration_s": 8.434}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 127, "policy_calls": 16, "duration_s": 8.231}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 129, "policy_calls": 17, "duration_s": 8.36}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 136, "policy_calls": 17, "duration_s": 8.634}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 114, "policy_calls": 15, "duration_s": 7.879}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 121, "policy_calls": 16, "duration_s": 8.039}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 118, "policy_calls": 15, "duration_s": 7.744}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 120, "policy_calls": 15, "duration_s": 7.74}
+{"task": "pick up the orange juice and place it in the basket", "success": true, "policy_steps": 132, "policy_calls": 17, "duration_s": 8.506}

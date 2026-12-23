@@ -1,0 +1,97 @@
+{
+  "started": "2026-10-03T09:14:44",
+  "args": [
+    "--pretrained_checkpoint",
+    "/checkpoints/oft",
+    "--task_suite_name",
+    "libero_spatial",
+    "--num_trials_per_task",
+    "1",
+    "--center_crop",
+    "True",
+    "--seed",
+    "7"
+  ],
+  "success_rate": 1.0,
+  "episodes": 10,
+  "successes": 10,
+  "per_task": {
+    "pick up the black bowl between the plate and the ramekin and place it on the plate": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl next to the ramekin and place it on the plate": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl from table center and place it on the plate": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl on the cookie box and place it on the plate": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl on the ramekin and place it on the plate": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl next to the cookie box and place it on the plate": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl on the stove and place it on the plate": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl next to the plate and place it on the plate": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    "pick up the black bowl on the wooden cabinet and place it on the plate": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    }
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "driver": "595.91.07",
+    "gpu_memory_total": "24576 MiB",
+    "torch": "2.2.0+cu121",
+    "cuda": "12.1"
+  },
+  "vram": {
+    "peak_torch_allocated_gib": 14.977,
+    "peak_torch_reserved_gib": 15.178,
+    "peak_nvidia_smi_gib": 16.763,
+    "after_model_load_gib": 14.403
+  },
+  "time": {
+    "wall_clock_total_s": 247.5,
+    "model_load_s": 139.52,
+    "eval_s": 108.0
+  },
+  "policy_speed": {
+    "calls": 129,
+    "actions_per_call": 8,
+    "latency_mean_ms": 187.84,
+    "latency_p50_ms": 187.55,
+    "latency_p95_ms": 192.27,
+    "throughput_actions_per_s": 42.59,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronized, first call excluded as warm-up"
+  }
+}

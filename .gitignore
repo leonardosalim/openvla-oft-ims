@@ -1,0 +1,11 @@
+checkpoints/
+third_party/
+__pycache__/
+*.mp4
+*.pt
+*.safetensors
+results/*/rollouts/
+results/*/experiments/
+results_ext/**/traces/
+results_ext/**/videos/
+results_ext/**/run.log

@@ -1,0 +1,426 @@
+[
+{
+"keep": 1.0,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.75,
+"keep_wrist": -1.0,
+"prune_layer": 1,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 1,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.375,
+"keep_wrist": -1.0,
+"prune_layer": 1,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 1,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.125,
+"keep_wrist": -1.0,
+"prune_layer": 1,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.75,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.375,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.125,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.75,
+"keep_wrist": -1.0,
+"prune_layer": 3,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 3,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.375,
+"keep_wrist": -1.0,
+"prune_layer": 3,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 3,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.125,
+"keep_wrist": -1.0,
+"prune_layer": 3,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.75,
+"keep_wrist": -1.0,
+"prune_layer": 4,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 4,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.375,
+"keep_wrist": -1.0,
+"prune_layer": 4,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 4,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.125,
+"keep_wrist": -1.0,
+"prune_layer": 4,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.75,
+"keep_wrist": -1.0,
+"prune_layer": 8,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 8,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.375,
+"keep_wrist": -1.0,
+"prune_layer": 8,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 8,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.125,
+"keep_wrist": -1.0,
+"prune_layer": 8,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.75,
+"keep_wrist": -1.0,
+"prune_layer": 16,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 16,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.375,
+"keep_wrist": -1.0,
+"prune_layer": 16,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 16,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.125,
+"keep_wrist": -1.0,
+"prune_layer": 16,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "random",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "grid",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "text",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "both",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 0,
+"score": "attn",
+"query": "text",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 0,
+"score": "grid",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": false
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "random",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "grid",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "text",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "both",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 0,
+"score": "attn",
+"query": "text",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 0,
+"score": "grid",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.25,
+"keep_wrist": -1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": false
+},
+{
+"keep": 0.25,
+"keep_wrist": 0.75,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.75,
+"keep_wrist": 0.25,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.125,
+"keep_wrist": 0.5,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": 0.125,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.0,
+"keep_wrist": 1.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 1.0,
+"keep_wrist": 0.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.0,
+"keep_wrist": 0.5,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+},
+{
+"keep": 0.5,
+"keep_wrist": 0.0,
+"prune_layer": 2,
+"score": "attn",
+"query": "action",
+"keep_pos": true
+}
+]

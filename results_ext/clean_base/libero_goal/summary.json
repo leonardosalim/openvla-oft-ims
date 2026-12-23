@@ -1,0 +1,95 @@
+{
+  "started": "2026-11-24T17:05:53",
+  "suite": "libero_goal",
+  "settings": {
+    "out_dir": "/workspace/results_ext/clean_base",
+    "ckpt": "/checkpoints/oft",
+    "suite": "libero_spatial,libero_object,libero_goal,libero_10",
+    "trials": 2,
+    "seed": 7,
+    "horizon": 8,
+    "recover": "none",
+    "episodes": "",
+    "save_obs_every": 0,
+    "video": "none",
+    "replay_resets": 1,
+    "env_seed": 0,
+    "quant": "none",
+    "keep": 1.0,
+    "keep_wrist": -1.0,
+    "prune_layer": 2,
+    "score": "attn",
+    "query": "action",
+    "keep_pos": 1,
+    "custom_forward": 1,
+    "strip_hooks": 0
+  },
+  "layers": {
+    "linear_4bit": 0,
+    "linear_bf16": 437
+  },
+  "episodes": 20,
+  "successes": 19,
+  "success_rate": 0.95,
+  "episodes_with_recovery": 0,
+  "per_task": {
+    "open the middle drawer of the cabinet": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "put the bowl on the stove": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "put the wine bottle on top of the cabinet": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "open the top drawer and put the bowl inside": {
+      "episodes": 2,
+      "successes": 1
+    },
+    "put the bowl on top of the cabinet": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "push the plate to the front of the stove": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "put the cream cheese in the bowl": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "turn on the stove": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "put the bowl on the plate": {
+      "episodes": 2,
+      "successes": 2
+    },
+    "put the wine bottle on the rack": {
+      "episodes": 2,
+      "successes": 2
+    }
+  },
+  "vram": {
+    "after_model_load_gib": 14.411,
+    "peak_torch_allocated_gib": 14.47,
+    "peak_torch_reserved_gib": 14.734,
+    "peak_nvidia_smi_gib": 15.762
+  },
+  "time": {
+    "model_load_s": 0.0,
+    "wall_clock_this_process_s": 176.1,
+    "episode_time_sum_s": 159.2
+  },
+  "policy_speed": {
+    "calls": 292,
+    "latency_mean_ms": 241.98,
+    "latency_p50_ms_this_process": 241.83,
+    "latency_p95_ms_this_process": 245.88,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronised. Only valid as a speed measurement when nothing else was using the GPU."
+  }
+}

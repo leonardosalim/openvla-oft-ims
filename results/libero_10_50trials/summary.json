@@ -1,0 +1,97 @@
+{
+  "started": "2026-10-03T20:15:33",
+  "args": [
+    "--pretrained_checkpoint",
+    "/checkpoints/oft",
+    "--task_suite_name",
+    "libero_10",
+    "--num_trials_per_task",
+    "50",
+    "--center_crop",
+    "True",
+    "--seed",
+    "7"
+  ],
+  "success_rate": 0.946,
+  "episodes": 500,
+  "successes": 473,
+  "per_task": {
+    "put both the alphabet soup and the tomato sauce in the basket": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "put both the cream cheese box and the butter in the basket": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "turn on the stove and put the moka pot on it": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    "put the black bowl in the bottom drawer of the cabinet and close it": {
+      "episodes": 50,
+      "successes": 45,
+      "success_rate": 0.9
+    },
+    "put the white mug on the left plate and put the yellow and white mug on the right plate": {
+      "episodes": 50,
+      "successes": 45,
+      "success_rate": 0.9
+    },
+    "pick up the book and place it in the back compartment of the caddy": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "put the white mug on the plate and put the chocolate pudding to the right of the plate": {
+      "episodes": 50,
+      "successes": 47,
+      "success_rate": 0.94
+    },
+    "put both the alphabet soup and the cream cheese box in the basket": {
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98
+    },
+    "put both moka pots on the stove": {
+      "episodes": 50,
+      "successes": 45,
+      "success_rate": 0.9
+    },
+    "put the yellow and white mug in the microwave and close it": {
+      "episodes": 50,
+      "successes": 44,
+      "success_rate": 0.88
+    }
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "driver": "595.91.07",
+    "gpu_memory_total": "24576 MiB",
+    "torch": "2.2.0+cu121",
+    "cuda": "12.1"
+  },
+  "vram": {
+    "peak_torch_allocated_gib": 14.98,
+    "peak_torch_reserved_gib": 15.178,
+    "peak_nvidia_smi_gib": 17.106,
+    "after_model_load_gib": 14.403
+  },
+  "time": {
+    "wall_clock_total_s": 7663.2,
+    "model_load_s": 4.24,
+    "eval_s": 7659.0
+  },
+  "policy_speed": {
+    "calls": 16657,
+    "actions_per_call": 8,
+    "latency_mean_ms": 204.28,
+    "latency_p50_ms": 202.37,
+    "latency_p95_ms": 222.48,
+    "throughput_actions_per_s": 39.16,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronized, first call excluded as warm-up"
+  }
+}

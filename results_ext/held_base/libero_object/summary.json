@@ -1,0 +1,10 @@
+{
+ "suite": "libero_object",
+ "derived_from": [
+  "held_rec",
+  "held_norec"
+ ],
+ "episodes": 500,
+ "successes": 488,
+ "note": "episodes without a rule firing are taken from the run with the watchdog; the others were re-run without it"
+}

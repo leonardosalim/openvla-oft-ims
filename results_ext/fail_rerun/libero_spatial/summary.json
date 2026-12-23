@@ -1,0 +1,72 @@
+{
+  "started": "2026-11-23T06:47:39",
+  "settings": {
+    "out_dir": "/workspace/results_ext/fail_rerun/libero_spatial",
+    "ckpt": "/checkpoints/oft",
+    "suite": "libero_spatial",
+    "trials": 50,
+    "seed": 7,
+    "horizon": 8,
+    "recover": "none",
+    "episodes": "/workspace/results_ext/lists/fail_libero_spatial.json",
+    "save_obs_every": 0,
+    "video": "all",
+    "replay_resets": 1,
+    "quant": "none",
+    "keep": 1.0,
+    "keep_wrist": -1.0,
+    "prune_layer": 2,
+    "score": "attn",
+    "query": "action",
+    "keep_pos": 1,
+    "custom_forward": 1
+  },
+  "layers": {
+    "linear_4bit": 0,
+    "linear_bf16": 437
+  },
+  "episodes": 11,
+  "successes": 0,
+  "success_rate": 0.0,
+  "episodes_with_recovery": 0,
+  "per_task": {
+    "pick up the black bowl next to the ramekin and place it on the plate": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate": {
+      "episodes": 2,
+      "successes": 0
+    },
+    "pick up the black bowl on the ramekin and place it on the plate": {
+      "episodes": 1,
+      "successes": 0
+    },
+    "pick up the black bowl on the stove and place it on the plate": {
+      "episodes": 5,
+      "successes": 0
+    },
+    "pick up the black bowl on the wooden cabinet and place it on the plate": {
+      "episodes": 2,
+      "successes": 0
+    }
+  },
+  "vram": {
+    "after_model_load_gib": 14.403,
+    "peak_torch_allocated_gib": 14.685,
+    "peak_torch_reserved_gib": 14.732,
+    "peak_nvidia_smi_gib": 15.826
+  },
+  "time": {
+    "model_load_s": 21.1,
+    "wall_clock_this_process_s": 485.6,
+    "episode_time_sum_s": 160.8
+  },
+  "policy_speed": {
+    "calls": 308,
+    "latency_mean_ms": 206.57,
+    "latency_p50_ms_this_process": 205.14,
+    "latency_p95_ms_this_process": 212.42,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronised. Only valid as a speed measurement when nothing else was using the GPU."
+  }
+}

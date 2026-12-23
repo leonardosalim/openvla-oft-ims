@@ -1,0 +1,95 @@
+{
+  "started": "2026-11-25T06:00:25",
+  "suite": "libero_object",
+  "settings": {
+    "out_dir": "/workspace/results_ext/held_rec",
+    "ckpt": "/checkpoints/oft",
+    "suite": "libero_spatial,libero_object,libero_goal,libero_10",
+    "trials": 50,
+    "seed": 7,
+    "horizon": 8,
+    "recover": "both",
+    "episodes": "",
+    "save_obs_every": 0,
+    "video": "fail",
+    "replay_resets": 1,
+    "env_seed": 1,
+    "quant": "none",
+    "keep": 1.0,
+    "keep_wrist": -1.0,
+    "prune_layer": 2,
+    "score": "attn",
+    "query": "action",
+    "keep_pos": 1,
+    "custom_forward": 1,
+    "strip_hooks": 0
+  },
+  "layers": {
+    "linear_4bit": 0,
+    "linear_bf16": 437
+  },
+  "episodes": 500,
+  "successes": 488,
+  "success_rate": 0.976,
+  "episodes_with_recovery": 30,
+  "per_task": {
+    "pick up the alphabet soup and place it in the basket": {
+      "episodes": 50,
+      "successes": 45
+    },
+    "pick up the cream cheese and place it in the basket": {
+      "episodes": 50,
+      "successes": 50
+    },
+    "pick up the salad dressing and place it in the basket": {
+      "episodes": 50,
+      "successes": 49
+    },
+    "pick up the bbq sauce and place it in the basket": {
+      "episodes": 50,
+      "successes": 49
+    },
+    "pick up the ketchup and place it in the basket": {
+      "episodes": 50,
+      "successes": 50
+    },
+    "pick up the tomato sauce and place it in the basket": {
+      "episodes": 50,
+      "successes": 49
+    },
+    "pick up the butter and place it in the basket": {
+      "episodes": 50,
+      "successes": 49
+    },
+    "pick up the milk and place it in the basket": {
+      "episodes": 50,
+      "successes": 50
+    },
+    "pick up the chocolate pudding and place it in the basket": {
+      "episodes": 50,
+      "successes": 50
+    },
+    "pick up the orange juice and place it in the basket": {
+      "episodes": 50,
+      "successes": 47
+    }
+  },
+  "vram": {
+    "after_model_load_gib": 14.403,
+    "peak_torch_allocated_gib": 14.685,
+    "peak_torch_reserved_gib": 14.734,
+    "peak_nvidia_smi_gib": 15.767
+  },
+  "time": {
+    "model_load_s": 4.4,
+    "wall_clock_this_process_s": 2611.1,
+    "episode_time_sum_s": 4821.7
+  },
+  "policy_speed": {
+    "calls": 8814,
+    "latency_mean_ms": 249.07,
+    "latency_p50_ms_this_process": 242.79,
+    "latency_p95_ms_this_process": 251.17,
+    "note": "latency = wall time of get_action (preprocessing + forward pass), CUDA-synchronised. Only valid as a speed measurement when nothing else was using the GPU."
+  }
+}
